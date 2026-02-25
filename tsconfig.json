@@ -3,7 +3,7 @@
     "outDir": "./dist",
     "rootDir": "./src",
     "target": "es2020",
-    "module": "esnext",
+    "module": "commonjs",
     "esModuleInterop": true,
     "skipLibCheck": true,
     "sourceMap": true,
